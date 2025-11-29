@@ -1,0 +1,4 @@
+project_id = "kxuzxiehzvqdicanctqf"
+
+[functions.graphql]
+verify_jwt = false
